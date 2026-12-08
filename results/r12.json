@@ -1,0 +1,934 @@
+{
+  "disjoint": {
+    "window": "2004-2024",
+    "note": "The 2004–2024 complete set contains the 24-year set. The added pixels are the remainder. The interval resamples 0.5° blocks and is the added-set slope minus the 24-year-set slope.",
+    "sets": {
+      "complete_2001_2024": {
+        "pixels": 10215,
+        "area_km2": 224605.45518684387,
+        "fraction_of_reference": 0.4570890119190435,
+        "slope_2004_2024": 0.009561976083493596
+      },
+      "added_2004_2024": {
+        "pixels": 6907,
+        "area_km2": 156217.32840156555,
+        "fraction_of_reference": 0.3179140249478983,
+        "slope_2004_2024": 0.02090221142080724
+      },
+      "complete_2004_2024": {
+        "pixels": 17122,
+        "area_km2": 380822.7835884094,
+        "fraction_of_reference": 0.7750030368669417,
+        "slope_2004_2024": 0.015338225795331244
+      }
+    },
+    "paired_difference": {
+      "seed": 20261219,
+      "draws": 1000,
+      "estimate": 0.011340235337313645,
+      "interval95": [
+        0.006365697746987384,
+        0.01482931010634557
+      ],
+      "finite_draws": 1000
+    }
+  },
+  "ndvi_coverage_sensitivity": [
+    {
+      "rule": "any valid reference pixel",
+      "cells": 4642,
+      "pml_gpp": 0.8710051627014738,
+      "mod17": 0.9076860000324198,
+      "pml_et": 0.5951827979220553,
+      "mod16": 0.7131859113324598
+    },
+    {
+      "rule": ">=50% of reference area",
+      "cells": 4349,
+      "pml_gpp": 0.8797425497704204,
+      "mod17": 0.9147438187945955,
+      "pml_et": 0.5925924073716478,
+      "mod16": 0.7113154211868805
+    },
+    {
+      "rule": ">=70% of reference area",
+      "cells": 4010,
+      "pml_gpp": 0.8838899746772778,
+      "mod17": 0.9188177803087029,
+      "pml_et": 0.5980845569597731,
+      "mod16": 0.7193606858320825
+    },
+    {
+      "rule": "100% of reference area",
+      "cells": 3747,
+      "pml_gpp": 0.8867677218365533,
+      "mod17": 0.9231773986489153,
+      "pml_et": 0.5963589894810992,
+      "mod16": 0.721866754663411
+    }
+  ],
+  "calendar_years_on_retained_cells": {
+    "retained_cells": 3495,
+    "cell_years_removed_by_calendar_restriction": 0,
+    "identical_year_sets": 1
+  },
+  "stable_barren": {
+    "definition": "Reference vegetation requires a median early NDVI above 0.10 and is not a dominant-class land-cover rule. The stable-barren label is the area-dominant MCD12Q1 cohort. A cell can meet both.",
+    "vegetation_candidates_with_dominant_barren": 1177,
+    "median_reference_fraction_in_those_candidates": 0.7500970363616943,
+    "minimum_reference_fraction_in_those_candidates": 0.5,
+    "reference_pixels_inside_those_candidates": 3730,
+    "median_early_ndvi": 0.11872801184654236,
+    "minimum_early_ndvi": 0.1000341847538948
+  },
+  "ipw": {
+    "primary": "standardized linear logistic",
+    "continuous_covariates_scaled": [
+      "aridity",
+      "elevation_km",
+      "irrigation_percent",
+      "latitude",
+      "year"
+    ],
+    "binary_covariates_unscaled": [
+      "terra_only_calendar_year",
+      "north",
+      "east"
+    ],
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "penalty": "l2",
+    "full_sample_iterations": 23,
+    "full_sample_converged": 1,
+    "in_sample": {
+      "auc": 0.8770574413817586,
+      "brier": 0.06786128916043802
+    },
+    "spatial_block_cv": {
+      "auc": 0.8728750477854526,
+      "brier": 0.06848992306399938
+    },
+    "spatial_cv_iterations": [
+      22,
+      21,
+      22,
+      16,
+      17
+    ],
+    "spatial_cv_note": "The scaler is fit on the training blocks of each fold and applied to the held-out blocks.",
+    "slope_per_decade": 0.016129133587611352,
+    "effective_sample_size_min": 7529.5848361491235,
+    "max_inverse_probability": 52.52606329808536,
+    "caps": {
+      "cap_10": 0.016129133587611352,
+      "cap_20": 0.016129133587611352,
+      "cap_50": 0.016129133587611352,
+      "uncapped": 0.016129133587611352
+    },
+    "weight_quantiles_among_observed": {
+      "0.5": 1.0297988031596608,
+      "0.9": 1.2593357147363793,
+      "0.95": 1.4925839963185115,
+      "0.99": 2.453672547976852,
+      "1.0": 52.526063298085354
+    },
+    "standardized_mean_differences": [
+      {
+        "covariate": "year",
+        "before": 0.043448919997184796,
+        "after": 0.0014881366281154613
+      },
+      {
+        "covariate": "terra_only_calendar_year",
+        "before": -0.10418080149120182,
+        "after": -0.006705337327941576
+      },
+      {
+        "covariate": "elevation_km",
+        "before": -0.13392623224077937,
+        "after": 0.0018353943570443337
+      },
+      {
+        "covariate": "aridity",
+        "before": -0.08252569205042956,
+        "after": -0.011578290321526442
+      },
+      {
+        "covariate": "irrigation_percent",
+        "before": 0.029831869182582495,
+        "after": 0.0012156630815216747
+      },
+      {
+        "covariate": "latitude",
+        "before": 0.06362607031628988,
+        "after": -0.006160177909094301
+      },
+      {
+        "covariate": "north",
+        "before": 0.06437913273510587,
+        "after": -0.010041833944117411
+      },
+      {
+        "covariate": "east",
+        "before": 0.009019542606182507,
+        "after": -0.0008177325678433794
+      }
+    ],
+    "year_balance": [
+      {
+        "year": 2001,
+        "covariate": "elevation_km",
+        "before": -0.5129335368164809,
+        "after": -0.2617846919003835
+      },
+      {
+        "year": 2001,
+        "covariate": "aridity",
+        "before": -0.21827593153218203,
+        "after": -0.17602721154978773
+      },
+      {
+        "year": 2001,
+        "covariate": "irrigation_percent",
+        "before": 0.008599847030350155,
+        "after": 0.0038287422566899436
+      },
+      {
+        "year": 2001,
+        "covariate": "latitude",
+        "before": 0.4365794565293155,
+        "after": 0.22698250516049512
+      },
+      {
+        "year": 2002,
+        "covariate": "elevation_km",
+        "before": -0.3843927625301395,
+        "after": 0.09980982257944215
+      },
+      {
+        "year": 2002,
+        "covariate": "aridity",
+        "before": -0.2422935235095446,
+        "after": -0.048990978716744696
+      },
+      {
+        "year": 2002,
+        "covariate": "irrigation_percent",
+        "before": 0.11669899382898881,
+        "after": 0.0320358745650869
+      },
+      {
+        "year": 2002,
+        "covariate": "latitude",
+        "before": 0.18130338344275235,
+        "after": -0.11919571018128786
+      },
+      {
+        "year": 2003,
+        "covariate": "elevation_km",
+        "before": -0.1703232762196297,
+        "after": -0.08038259025483788
+      },
+      {
+        "year": 2003,
+        "covariate": "aridity",
+        "before": -0.1440734147007318,
+        "after": -0.10820340808026312
+      },
+      {
+        "year": 2003,
+        "covariate": "irrigation_percent",
+        "before": 0.0466462055771438,
+        "after": 0.02661370751223387
+      },
+      {
+        "year": 2003,
+        "covariate": "latitude",
+        "before": 0.037176228930303444,
+        "after": -0.012966876394877423
+      },
+      {
+        "year": 2004,
+        "covariate": "elevation_km",
+        "before": -0.011041125384009311,
+        "after": 0.170288143394835
+      },
+      {
+        "year": 2004,
+        "covariate": "aridity",
+        "before": 0.010300963263774483,
+        "after": 0.13441608879139472
+      },
+      {
+        "year": 2004,
+        "covariate": "irrigation_percent",
+        "before": -0.009023888344001068,
+        "after": -0.049914174323832536
+      },
+      {
+        "year": 2004,
+        "covariate": "latitude",
+        "before": 0.02078950757505426,
+        "after": -0.054481978900260686
+      },
+      {
+        "year": 2005,
+        "covariate": "elevation_km",
+        "before": -0.16888129382172917,
+        "after": -0.07861725605388797
+      },
+      {
+        "year": 2005,
+        "covariate": "aridity",
+        "before": -0.07688886971159209,
+        "after": -0.01658193643581187
+      },
+      {
+        "year": 2005,
+        "covariate": "irrigation_percent",
+        "before": 0.048583119374037184,
+        "after": 0.026578381342859593
+      },
+      {
+        "year": 2005,
+        "covariate": "latitude",
+        "before": 0.0799898894717409,
+        "after": 0.040642413966980144
+      },
+      {
+        "year": 2006,
+        "covariate": "elevation_km",
+        "before": -0.09058517825624736,
+        "after": 0.037758231492421586
+      },
+      {
+        "year": 2006,
+        "covariate": "aridity",
+        "before": -0.07675735491248646,
+        "after": -0.012489847167483019
+      },
+      {
+        "year": 2006,
+        "covariate": "irrigation_percent",
+        "before": 0.021479691819053796,
+        "after": -0.007767688432616538
+      },
+      {
+        "year": 2006,
+        "covariate": "latitude",
+        "before": 0.03230852515309726,
+        "after": -0.030079829889535416
+      },
+      {
+        "year": 2007,
+        "covariate": "elevation_km",
+        "before": -0.052735377002158315,
+        "after": 0.09715072132424477
+      },
+      {
+        "year": 2007,
+        "covariate": "aridity",
+        "before": -0.03510010211003444,
+        "after": 0.041655416967156085
+      },
+      {
+        "year": 2007,
+        "covariate": "irrigation_percent",
+        "before": 0.0017738732682807574,
+        "after": -0.0318231988777976
+      },
+      {
+        "year": 2007,
+        "covariate": "latitude",
+        "before": 0.03780700181468517,
+        "after": -0.03519730724062264
+      },
+      {
+        "year": 2008,
+        "covariate": "elevation_km",
+        "before": -0.07095077209872457,
+        "after": 0.07258837161304652
+      },
+      {
+        "year": 2008,
+        "covariate": "aridity",
+        "before": -0.035599582612931925,
+        "after": 0.03510548321825388
+      },
+      {
+        "year": 2008,
+        "covariate": "irrigation_percent",
+        "before": 0.009308288172740884,
+        "after": -0.022886810913512138
+      },
+      {
+        "year": 2008,
+        "covariate": "latitude",
+        "before": 0.04457409565826792,
+        "after": -0.026510353657042778
+      },
+      {
+        "year": 2009,
+        "covariate": "elevation_km",
+        "before": -0.10369446502823723,
+        "after": 0.0004057594784275802
+      },
+      {
+        "year": 2009,
+        "covariate": "aridity",
+        "before": -0.06665775929459768,
+        "after": -0.002138135341405458
+      },
+      {
+        "year": 2009,
+        "covariate": "irrigation_percent",
+        "before": 0.02137020195245218,
+        "after": -0.004603407167692272
+      },
+      {
+        "year": 2009,
+        "covariate": "latitude",
+        "before": 0.04604978186668524,
+        "after": -0.0013165514283208137
+      },
+      {
+        "year": 2010,
+        "covariate": "elevation_km",
+        "before": -0.21909173926817307,
+        "after": -0.12485311744601177
+      },
+      {
+        "year": 2010,
+        "covariate": "aridity",
+        "before": -0.06785262342626408,
+        "after": -0.007980041119838925
+      },
+      {
+        "year": 2010,
+        "covariate": "irrigation_percent",
+        "before": 0.04368506089515288,
+        "after": 0.02224195879950246
+      },
+      {
+        "year": 2010,
+        "covariate": "latitude",
+        "before": 0.15084840085627163,
+        "after": 0.10898031064135358
+      },
+      {
+        "year": 2011,
+        "covariate": "elevation_km",
+        "before": -0.07136196175404817,
+        "after": 0.06606210777014054
+      },
+      {
+        "year": 2011,
+        "covariate": "aridity",
+        "before": -0.0746911871047922,
+        "after": -0.0031337228728622077
+      },
+      {
+        "year": 2011,
+        "covariate": "irrigation_percent",
+        "before": 0.021209334971912425,
+        "after": -0.011036135232152048
+      },
+      {
+        "year": 2011,
+        "covariate": "latitude",
+        "before": 0.01645130580201869,
+        "after": -0.04909071208955113
+      },
+      {
+        "year": 2012,
+        "covariate": "elevation_km",
+        "before": -0.20462435023025757,
+        "after": -0.12170979793160491
+      },
+      {
+        "year": 2012,
+        "covariate": "aridity",
+        "before": -0.06719444795695712,
+        "after": -0.00398372899607971
+      },
+      {
+        "year": 2012,
+        "covariate": "irrigation_percent",
+        "before": 0.05334524658915487,
+        "after": 0.03219602293040448
+      },
+      {
+        "year": 2012,
+        "covariate": "latitude",
+        "before": 0.11893258594820208,
+        "after": 0.08564883424559838
+      },
+      {
+        "year": 2013,
+        "covariate": "elevation_km",
+        "before": -0.057683576064556055,
+        "after": 0.10940980659154088
+      },
+      {
+        "year": 2013,
+        "covariate": "aridity",
+        "before": -0.07083463810274854,
+        "after": 0.01617854962046255
+      },
+      {
+        "year": 2013,
+        "covariate": "irrigation_percent",
+        "before": 0.02070590188410078,
+        "after": -0.01747329617670422
+      },
+      {
+        "year": 2013,
+        "covariate": "latitude",
+        "before": 0.0029155532995212728,
+        "after": -0.07669645729683458
+      },
+      {
+        "year": 2014,
+        "covariate": "elevation_km",
+        "before": -0.08519911057436301,
+        "after": 0.04896008209413186
+      },
+      {
+        "year": 2014,
+        "covariate": "aridity",
+        "before": -0.0613947107682364,
+        "after": 0.013525820643982023
+      },
+      {
+        "year": 2014,
+        "covariate": "irrigation_percent",
+        "before": 0.01835832090051329,
+        "after": -0.013759377906717383
+      },
+      {
+        "year": 2014,
+        "covariate": "latitude",
+        "before": 0.03025780846674252,
+        "after": -0.03534079159415793
+      },
+      {
+        "year": 2015,
+        "covariate": "elevation_km",
+        "before": -0.13333187812905167,
+        "after": -0.01613385784615718
+      },
+      {
+        "year": 2015,
+        "covariate": "aridity",
+        "before": -0.12405737930486953,
+        "after": -0.07329460610756414
+      },
+      {
+        "year": 2015,
+        "covariate": "irrigation_percent",
+        "before": 0.040410754659773084,
+        "after": 0.013234759308339505
+      },
+      {
+        "year": 2015,
+        "covariate": "latitude",
+        "before": 0.027308615010565418,
+        "after": -0.03571520265568109
+      },
+      {
+        "year": 2016,
+        "covariate": "elevation_km",
+        "before": -0.13684462141947926,
+        "after": 0.004824944191373672
+      },
+      {
+        "year": 2016,
+        "covariate": "aridity",
+        "before": -0.11493266423868898,
+        "after": -0.05914177021222388
+      },
+      {
+        "year": 2016,
+        "covariate": "irrigation_percent",
+        "before": 0.040796498903961774,
+        "after": 0.009623016435513701
+      },
+      {
+        "year": 2016,
+        "covariate": "latitude",
+        "before": 0.0438865205735697,
+        "after": -0.03058943103358117
+      },
+      {
+        "year": 2017,
+        "covariate": "elevation_km",
+        "before": -0.15145196859071283,
+        "after": -0.0361352888467279
+      },
+      {
+        "year": 2017,
+        "covariate": "aridity",
+        "before": -0.082552667984488,
+        "after": -0.018721184498789893
+      },
+      {
+        "year": 2017,
+        "covariate": "irrigation_percent",
+        "before": 0.04470650332162277,
+        "after": 0.01673337018687502
+      },
+      {
+        "year": 2017,
+        "covariate": "latitude",
+        "before": 0.06293819531259527,
+        "after": 0.008378984082847598
+      },
+      {
+        "year": 2018,
+        "covariate": "elevation_km",
+        "before": -0.11179544742677572,
+        "after": 0.03613355146665175
+      },
+      {
+        "year": 2018,
+        "covariate": "aridity",
+        "before": -0.06949517735822192,
+        "after": 0.0005371565082460584
+      },
+      {
+        "year": 2018,
+        "covariate": "irrigation_percent",
+        "before": 0.023032046673846673,
+        "after": -0.010228721446296996
+      },
+      {
+        "year": 2018,
+        "covariate": "latitude",
+        "before": 0.05754541880012085,
+        "after": -0.01672878808445716
+      },
+      {
+        "year": 2019,
+        "covariate": "elevation_km",
+        "before": -0.1639221687855067,
+        "after": -0.07128987362326662
+      },
+      {
+        "year": 2019,
+        "covariate": "aridity",
+        "before": -0.10940448434713189,
+        "after": -0.06647647270427226
+      },
+      {
+        "year": 2019,
+        "covariate": "irrigation_percent",
+        "before": 0.043211094564640236,
+        "after": 0.020822948319821035
+      },
+      {
+        "year": 2019,
+        "covariate": "latitude",
+        "before": 0.06331248976027042,
+        "after": 0.01420210398928377
+      },
+      {
+        "year": 2020,
+        "covariate": "elevation_km",
+        "before": -0.09633116998730104,
+        "after": 0.04847990103595237
+      },
+      {
+        "year": 2020,
+        "covariate": "aridity",
+        "before": -0.051077865952094785,
+        "after": 0.04104112653444549
+      },
+      {
+        "year": 2020,
+        "covariate": "irrigation_percent",
+        "before": 0.019733006580715622,
+        "after": -0.015554378591737143
+      },
+      {
+        "year": 2020,
+        "covariate": "latitude",
+        "before": 0.04325333337340308,
+        "after": -0.02145596764714292
+      },
+      {
+        "year": 2021,
+        "covariate": "elevation_km",
+        "before": -0.12410581903454444,
+        "after": 0.00447315181410938
+      },
+      {
+        "year": 2021,
+        "covariate": "aridity",
+        "before": -0.07503472287938966,
+        "after": 0.006192581625411058
+      },
+      {
+        "year": 2021,
+        "covariate": "irrigation_percent",
+        "before": 0.027795928364510485,
+        "after": -0.003849867899786389
+      },
+      {
+        "year": 2021,
+        "covariate": "latitude",
+        "before": 0.04505701151835084,
+        "after": -0.013733406176392139
+      },
+      {
+        "year": 2022,
+        "covariate": "elevation_km",
+        "before": -0.13078796406812804,
+        "after": 0.008815198828378503
+      },
+      {
+        "year": 2022,
+        "covariate": "aridity",
+        "before": -0.05098797241376319,
+        "after": 0.02679963220900301
+      },
+      {
+        "year": 2022,
+        "covariate": "irrigation_percent",
+        "before": 0.018328531089784408,
+        "after": -0.014149974837525628
+      },
+      {
+        "year": 2022,
+        "covariate": "latitude",
+        "before": 0.08670262665362635,
+        "after": 0.02079287027415552
+      },
+      {
+        "year": 2023,
+        "covariate": "elevation_km",
+        "before": -0.1587579281692446,
+        "after": -0.038486676931378944
+      },
+      {
+        "year": 2023,
+        "covariate": "aridity",
+        "before": -0.10434136597498493,
+        "after": -0.029126755014794763
+      },
+      {
+        "year": 2023,
+        "covariate": "irrigation_percent",
+        "before": 0.044712908863958956,
+        "after": 0.014708242799671109
+      },
+      {
+        "year": 2023,
+        "covariate": "latitude",
+        "before": 0.04067753489611248,
+        "after": -0.015813362999842862
+      },
+      {
+        "year": 2024,
+        "covariate": "elevation_km",
+        "before": -0.17273103936852133,
+        "after": -0.06216981913235083
+      },
+      {
+        "year": 2024,
+        "covariate": "aridity",
+        "before": -0.060933220055470264,
+        "after": 0.0019097903400444552
+      },
+      {
+        "year": 2024,
+        "covariate": "irrigation_percent",
+        "before": 0.036632162150082366,
+        "after": 0.009982450934374111
+      },
+      {
+        "year": 2024,
+        "covariate": "latitude",
+        "before": 0.11843318085095436,
+        "after": 0.06732403384056211
+      }
+    ],
+    "unstandardized_sensitivity": {
+      "slope_per_decade": 0.01593677569797331,
+      "iterations": 261,
+      "converged": 1,
+      "in_sample": {
+        "auc": 0.8765412390626104,
+        "brier": 0.06799513121432234
+      },
+      "note": "Same covariates and penalty, without centering or scaling. Not the primary estimator."
+    },
+    "calibration_deciles": [
+      {
+        "mean_predicted": 0.441614791572932,
+        "observed_rate": 0.4555758405598661,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.7706734202409038,
+        "observed_rate": 0.7448083067092651,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.8794654366720718,
+        "observed_rate": 0.8957667731629393,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9359316684184866,
+        "observed_rate": 0.9409706374562604,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9578948740478376,
+        "observed_rate": 0.9387646432374867,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9708978008527951,
+        "observed_rate": 0.9648562300319489,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9799926148128688,
+        "observed_rate": 0.984367868553172,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9864435988904855,
+        "observed_rate": 0.9964057507987221,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9897946485603142,
+        "observed_rate": 0.9959493382017344,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9927262275247212,
+        "observed_rate": 0.9876768598813327,
+        "pixel_years": 52584
+      }
+    ]
+  },
+  "ipw_bootstrap": {
+    "seed": 20261218,
+    "draws": 500,
+    "estimate": 0.016129133587611352,
+    "interval95": [
+      0.014371764330543534,
+      0.018870451732831937
+    ],
+    "finite_draws": 500,
+    "converged_draws": 500,
+    "convergence_proportion": 1.0,
+    "iteration_median": 19.0,
+    "iteration_max": 26,
+    "note": "Each draw resamples 0.5° blocks, refits the scaler on that draw, and refits the linear logistic model with a 2,000-iteration limit."
+  },
+  "mod16_support_drop": {
+    "eligible_cells": 5041,
+    "common_2023": 5026,
+    "common_2024": 3228,
+    "mod16_missing_2023": 0,
+    "mod16_missing_2024": 1804,
+    "pml_gpp_missing_2024": 0,
+    "pml_et_missing_2024": 0,
+    "mod17_missing_2024": 0,
+    "pml_et_below_50_2023": 15,
+    "pml_et_below_50_2024": 9,
+    "mod16_below_50_2024": 0,
+    "missing_and_threshold_overlap_2024": 0
+  },
+  "pml_only_wue": {
+    "seed": 20261220,
+    "draws": 1000,
+    "block_deg": 1.0,
+    "rows": [
+      {
+        "definition": "four_product_dynamic",
+        "gate_cells": 5041,
+        "cells_2024": 3228,
+        "cells_in_slope": 3228,
+        "slope_2001_2024": -0.019273533576924316,
+        "interval95_2001_2024": [
+          -0.049113120129779725,
+          0.007702539763085108
+        ],
+        "finite_draws_2001_2024": 1000,
+        "slope_2001_2023_same_cells": -0.012820138550437609,
+        "interval95_2001_2023_same_cells": [
+          -0.0395895350602343,
+          0.016222564912964445
+        ],
+        "finite_draws_2001_2023": 1000,
+        "ratio_2024": 1.279396091862445,
+        "note": "The 2001-2023 slope drops 2024 from the series and keeps the same cells. The 5,041-cell gate still uses 2020-2024 means."
+      },
+      {
+        "definition": "four_product_fixed",
+        "gate_cells": 5041,
+        "cells_2024": 3057,
+        "cells_in_slope": 3057,
+        "slope_2001_2024": -0.003798467992681601,
+        "interval95_2001_2024": [
+          -0.037621793172550086,
+          0.028518400020585897
+        ],
+        "finite_draws_2001_2024": 1000,
+        "slope_2001_2023_same_cells": -0.0016912799418953497,
+        "interval95_2001_2023_same_cells": [
+          -0.033801338915922546,
+          0.031142516013172264
+        ],
+        "finite_draws_2001_2023": 1000,
+        "ratio_2024": 1.2934057066636067,
+        "note": "The 2001-2023 slope drops 2024 from the series and keeps the same cells. The 5,041-cell gate still uses 2020-2024 means."
+      },
+      {
+        "definition": "pml_only_dynamic",
+        "gate_cells": 5041,
+        "cells_2024": 5032,
+        "cells_in_slope": 5032,
+        "slope_2001_2024": -0.012984228650595253,
+        "interval95_2001_2024": [
+          -0.03925815183460748,
+          0.015295784966108476
+        ],
+        "finite_draws_2001_2024": 1000,
+        "slope_2001_2023_same_cells": -0.012796295089087615,
+        "interval95_2001_2023_same_cells": [
+          -0.03862388107680197,
+          0.01626114583450719
+        ],
+        "finite_draws_2001_2023": 1000,
+        "ratio_2024": 1.3853721999500166,
+        "note": "The 2001-2023 slope drops 2024 from the series and keeps the same cells. The 5,041-cell gate still uses 2020-2024 means."
+      },
+      {
+        "definition": "pml_only_fixed",
+        "gate_cells": 5041,
+        "cells_2024": 4859,
+        "cells_in_slope": 4859,
+        "slope_2001_2024": -0.012321046216342002,
+        "interval95_2001_2024": [
+          -0.03856465742408134,
+          0.016438641320042573
+        ],
+        "finite_draws_2001_2024": 1000,
+        "slope_2001_2023_same_cells": -0.012237674684299862,
+        "interval95_2001_2023_same_cells": [
+          -0.03759351079946118,
+          0.01638674343482843
+        ],
+        "finite_draws_2001_2023": 1000,
+        "ratio_2024": 1.3953305437859074,
+        "note": "The 2001-2023 slope drops 2024 from the series and keeps the same cells. The 5,041-cell gate still uses 2020-2024 means."
+      }
+    ]
+  }
+}

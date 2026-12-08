@@ -1,0 +1,2188 @@
+{
+  "cross": {
+    "note": "Pixel sets are held fixed while the years change. Yearly valid still uses whatever reference pixels are valid in each year. The 2004–2024 complete set is not required to be valid in 2001–2003, so its 2001–2024 mean can miss those years inside the set. The interval resamples 0.5° blocks on the 2004–2024 window. It does not resample years and is not an equivalence test.",
+    "rows": [
+      {
+        "sample": "yearly_valid",
+        "area_km2": 491382.31138801575,
+        "fraction_of_reference": 1.0,
+        "slope_2001_2024": 0.017440346076592565,
+        "slope_2004_2024": 0.014782829372438116,
+        "full_period_allows_early_gaps": 0
+      },
+      {
+        "sample": "complete_2001_2024",
+        "area_km2": 224605.45518684387,
+        "fraction_of_reference": 0.4570890119190435,
+        "slope_2001_2024": 0.008606853910292676,
+        "slope_2004_2024": 0.009561976083493596,
+        "full_period_allows_early_gaps": 0
+      },
+      {
+        "sample": "complete_2004_2024",
+        "area_km2": 380822.7835884094,
+        "fraction_of_reference": 0.7750030368669417,
+        "slope_2001_2024": 0.014871966604864322,
+        "slope_2004_2024": 0.015338225795331244,
+        "full_period_allows_early_gaps": 1
+      },
+      {
+        "sample": "valid_in_2001",
+        "area_km2": 230663.8010082245,
+        "fraction_of_reference": 0.46941820180027366,
+        "slope_2001_2024": 0.008424738280262103,
+        "slope_2004_2024": 0.009913708227565661,
+        "full_period_allows_early_gaps": 0
+      },
+      {
+        "sample": "valid_in_2002",
+        "area_km2": 334837.23374176025,
+        "fraction_of_reference": 0.6814189806628163,
+        "slope_2001_2024": 0.014312432237115896,
+        "slope_2004_2024": 0.014429880873114441,
+        "full_period_allows_early_gaps": 0
+      }
+    ],
+    "paired_2004_2024": {
+      "seed": 20261208,
+      "draws": 1000,
+      "block_degrees": 0.5,
+      "window": "2004-2024",
+      "complete_2004_2024": 0.015338225795331244,
+      "complete_2001_2024": 0.009561976083493596,
+      "difference": 0.0057762497118376485,
+      "difference_interval95": [
+        0.003499400474689746,
+        0.007156373396681435
+      ],
+      "finite_draws": 1000
+    }
+  },
+  "missingness": {
+    "reference_domain": "Pixels valid in every year from 2004 through 2024. The reference slope is that sample's slope, not a trend for all Xinjiang vegetation.",
+    "reference_slope_per_decade": 0.015338225795331244,
+    "pixels": 17122,
+    "replicates": 80,
+    "bootstrap_draws": 200,
+    "estimators": "Dynamic uses the pixels still observed in a year. Complete-case keeps pixels observed in every simulated year. Fixed-stratum weights are the reference-domain aridity shares. IPW refits a logistic model on elevation, aridity, north, and year, and drops predicted probabilities below 0.02.",
+    "coverage_note": "Interval coverage is reported for the dynamic and complete-case estimators. Stratum and IPW coverage are not, because those weights were not rebuilt inside the block draws.",
+    "scenarios": [
+      {
+        "label": "MCAR, drop 10% of pixel-years",
+        "replicates": 80,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.01528989336860399,
+          "bias": -4.8332426727254116e-05,
+          "rmse": 0.00023027886040276273,
+          "interval_coverage": 1.0
+        },
+        "complete_case": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.01513142347844427,
+          "bias": -0.00020680231688697398,
+          "rmse": 0.000673479597560199,
+          "interval_coverage": 1.0
+        },
+        "fixed_stratum": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.015297948991197746,
+          "bias": -4.0276804133498184e-05,
+          "rmse": 0.00020245744949905974,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.015290900282632807,
+          "bias": -4.732551269843663e-05,
+          "rmse": 0.0002294733011552475,
+          "interval_coverage": null
+        }
+      },
+      {
+        "label": "MCAR, drop 30% of pixel-years",
+        "replicates": 80,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.015113418475945018,
+          "bias": -0.00022480731938622628,
+          "rmse": 0.0004034339154118174,
+          "interval_coverage": 1.0
+        },
+        "complete_case": {
+          "finite_replicates": 36,
+          "mean_estimate": 0.012873446928380728,
+          "bias": -0.0024647788669505157,
+          "rmse": 0.007100664194326881,
+          "interval_coverage": 0.425
+        },
+        "fixed_stratum": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.015140123515074802,
+          "bias": -0.00019810228025644167,
+          "rmse": 0.0003564397760671883,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.015110758735420804,
+          "bias": -0.00022746705991043975,
+          "rmse": 0.0004032785995398028,
+          "interval_coverage": null
+        }
+      },
+      {
+        "label": "MCAR, drop 50% of pixel-years",
+        "replicates": 80,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.01500314629428525,
+          "bias": -0.0003350795010459949,
+          "rmse": 0.0006012493883448184,
+          "interval_coverage": 1.0
+        },
+        "complete_case": {
+          "finite_replicates": 0,
+          "mean_estimate": null,
+          "bias": null,
+          "rmse": null,
+          "interval_coverage": 0.0
+        },
+        "fixed_stratum": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.015041902271136534,
+          "bias": -0.0002963235241947096,
+          "rmse": 0.0005526779206165019,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.015006799886046107,
+          "bias": -0.00033142590928513654,
+          "rmse": 0.0006024042699325731,
+          "interval_coverage": null
+        }
+      },
+      {
+        "label": "MAR from elevation, aridity, and north, mean drop 32%",
+        "replicates": 80,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.01614136947872713,
+          "bias": 0.000803143683395886,
+          "rmse": 0.0009579675624259582,
+          "interval_coverage": 1.0
+        },
+        "complete_case": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.025404001078811377,
+          "bias": 0.010065775283480132,
+          "rmse": 0.01018108327961657,
+          "interval_coverage": 0.0
+        },
+        "fixed_stratum": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.01600731769957268,
+          "bias": 0.0006690919042414371,
+          "rmse": 0.00082218855715886,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.014827876171226235,
+          "bias": -0.0005103496241050092,
+          "rmse": 0.0007336546204941499,
+          "interval_coverage": null
+        }
+      },
+      {
+        "label": "MNAR by below-median pixel slope (drop 50% or 10%)",
+        "replicates": 80,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.02014233766048657,
+          "bias": 0.004804111865155327,
+          "rmse": 0.004822036138049388,
+          "interval_coverage": 0.0
+        },
+        "complete_case": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.032078147896586306,
+          "bias": 0.016739922101255064,
+          "rmse": 0.01677439767618305,
+          "interval_coverage": 0.0
+        },
+        "fixed_stratum": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.02005554413581244,
+          "bias": 0.004717318340481195,
+          "rmse": 0.004734084078298307,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.019550429233293427,
+          "bias": 0.004212203437962183,
+          "rmse": 0.00423476460719254,
+          "interval_coverage": null
+        }
+      },
+      {
+        "label": "MNAR by NDVI level, mean drop 52%",
+        "replicates": 80,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.018595315676619102,
+          "bias": 0.003257089881287858,
+          "rmse": 0.003305563550842366,
+          "interval_coverage": 0.225
+        },
+        "complete_case": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.0059749450644136426,
+          "bias": -0.009363280730917602,
+          "rmse": 0.009443785769273587,
+          "interval_coverage": 0.0
+        },
+        "fixed_stratum": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.021042007068749147,
+          "bias": 0.005703781273417903,
+          "rmse": 0.005726702441009798,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 80,
+          "mean_estimate": 0.01905141156379947,
+          "bias": 0.0037131857684682256,
+          "rmse": 0.003766593982124727,
+          "interval_coverage": null
+        }
+      }
+    ],
+    "empirical": [
+      {
+        "label": "Empirical map of 2001–2021 coverage onto 2004–2024",
+        "replicates": 1,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.019352214503228146,
+          "bias": 0.004013988707896902,
+          "rmse": 0.004013988707896902,
+          "interval_coverage": 0.0
+        },
+        "complete_case": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.009561976083493596,
+          "bias": -0.0057762497118376485,
+          "rmse": 0.0057762497118376485,
+          "interval_coverage": 0.0
+        },
+        "fixed_stratum": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.01665997255201872,
+          "bias": 0.001321746756687477,
+          "rmse": 0.001321746756687477,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.016574771375478005,
+          "bias": 0.0012365455801467608,
+          "rmse": 0.0012365455801467608,
+          "interval_coverage": null
+        }
+      },
+      {
+        "label": "2001 locations, held for every year of 2004–2024",
+        "replicates": 1,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.009735338000039619,
+          "bias": -0.005602887795291625,
+          "rmse": 0.005602887795291625,
+          "interval_coverage": 0.0
+        },
+        "complete_case": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.009735338000039619,
+          "bias": -0.005602887795291625,
+          "rmse": 0.005602887795291625,
+          "interval_coverage": 0.0
+        },
+        "fixed_stratum": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.011521588421987054,
+          "bias": -0.00381663737334419,
+          "rmse": 0.00381663737334419,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.011387568179632025,
+          "bias": -0.003950657615699219,
+          "rmse": 0.003950657615699219,
+          "interval_coverage": null
+        }
+      },
+      {
+        "label": "2002 locations, held for every year of 2004–2024",
+        "replicates": 1,
+        "reference_slope": 0.015338225795331244,
+        "dynamic": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.014469581567589186,
+          "bias": -0.0008686442277420579,
+          "rmse": 0.0008686442277420579,
+          "interval_coverage": 1.0
+        },
+        "complete_case": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.014469581567589186,
+          "bias": -0.0008686442277420579,
+          "rmse": 0.0008686442277420579,
+          "interval_coverage": 1.0
+        },
+        "fixed_stratum": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.014834163927474959,
+          "bias": -0.0005040618678562852,
+          "rmse": 0.0005040618678562852,
+          "interval_coverage": null
+        },
+        "ipw": {
+          "finite_replicates": 1,
+          "mean_estimate": 0.014015081700810332,
+          "bias": -0.001323144094520912,
+          "rmse": 0.001323144094520912,
+          "interval_coverage": null
+        }
+      }
+    ]
+  },
+  "ipw": {
+    "wording": "reweighted estimate",
+    "in_sample": {
+      "auc": 0.8765412390626104,
+      "brier": 0.06799513121432234
+    },
+    "spatial_block_cv": {
+      "auc": 0.872905468765028,
+      "brier": 0.0684806859257755
+    },
+    "quadratic_spatial_block_cv": {
+      "auc": 0.8229326202319973,
+      "brier": 0.08175335759637693
+    },
+    "quadratic_error": null,
+    "calibration_deciles": [
+      {
+        "mean_predicted": 0.4425170880202041,
+        "observed_rate": 0.4537121557888331,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.770873218985777,
+        "observed_rate": 0.7471093868857447,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.8788185277856161,
+        "observed_rate": 0.8936558649018713,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9359891238478277,
+        "observed_rate": 0.9460862619808307,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9574877177949075,
+        "observed_rate": 0.9346379126730564,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.970739820328788,
+        "observed_rate": 0.9640194736041381,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9797736191996668,
+        "observed_rate": 0.9861554845580405,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9865578873639163,
+        "observed_rate": 0.9969192149703332,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.9897228797269241,
+        "observed_rate": 0.9951696333485471,
+        "pixel_years": 52584
+      },
+      {
+        "mean_predicted": 0.992459880049191,
+        "observed_rate": 0.9876768598813327,
+        "pixel_years": 52584
+      }
+    ],
+    "weight_quantiles_among_observed": {
+      "0.5": 1.0300033615633555,
+      "0.9": 1.260316334398417,
+      "0.95": 1.489383076210717,
+      "0.99": 2.462310323641133,
+      "1.0": 51.638058150849375
+    },
+    "standardized_mean_differences": [
+      {
+        "covariate": "year",
+        "before": 0.043448919997184796,
+        "after": -0.0065864976469047765
+      },
+      {
+        "covariate": "terra_only_calendar_year",
+        "before": -0.10418080149120182,
+        "after": -0.0075350939548717195
+      },
+      {
+        "covariate": "elevation_km",
+        "before": -0.13392623224077937,
+        "after": 0.0027449201524652393
+      },
+      {
+        "covariate": "aridity",
+        "before": -0.08252569205042956,
+        "after": -0.011175519101961982
+      },
+      {
+        "covariate": "irrigation_percent",
+        "before": 0.029831869182582495,
+        "after": 0.0010062631528375
+      },
+      {
+        "covariate": "latitude",
+        "before": 0.06362607031628988,
+        "after": -0.006928264934749844
+      },
+      {
+        "covariate": "north",
+        "before": 0.06437913273510587,
+        "after": -0.010198525878146042
+      },
+      {
+        "covariate": "east",
+        "before": 0.009019542606182507,
+        "after": -0.0008607116517123969
+      }
+    ],
+    "caps": {
+      "cap_10": {
+        "slope_per_decade": 0.01593677569797331,
+        "effective_sample_size_min": 7994.647267803197,
+        "max_inverse_probability": null
+      },
+      "cap_20": {
+        "slope_per_decade": 0.01593677569797331,
+        "effective_sample_size_min": 7689.314610692984,
+        "max_inverse_probability": null
+      },
+      "cap_50": {
+        "slope_per_decade": 0.01593677569797331,
+        "effective_sample_size_min": 7635.900776283601,
+        "max_inverse_probability": null
+      },
+      "uncapped": {
+        "slope_per_decade": 0.01593677569797331,
+        "effective_sample_size_min": 7620.20592146379,
+        "max_inverse_probability": 51.63805815084937
+      }
+    },
+    "coefficients": {
+      "year": 0.0004702373636232292,
+      "terra_only_calendar_year": -2.8706043733937445,
+      "elevation_km": -0.9288144011320616,
+      "aridity": -5.114105371505778,
+      "irrigation_percent": -0.007209376813885074,
+      "latitude": 0.0948500776255635,
+      "north": 0.5853788593454893,
+      "east": 0.5847105557682876
+    },
+    "intercept": 0.042198911309670246,
+    "refit_interval": {
+      "seed": 20261211,
+      "draws": 80,
+      "estimate": 0.01593677569797331,
+      "interval95": [
+        0.014155063232206134,
+        0.019220769236576746
+      ],
+      "note": "Each draw resamples 0.5° blocks of pixels and refits the logistic model. Eighty draws make the percentile interval approximate."
+    }
+  },
+  "same_sample": {
+    "pixels": 10215,
+    "rho": {
+      "0.2": {
+        "raw_rejections": 2679,
+        "bh_rejections": 2008,
+        "bh_proportion": 0.1965736661771904
+      },
+      "0.4": {
+        "raw_rejections": 2200,
+        "bh_rejections": 1310,
+        "bh_proportion": 0.1282427802251591
+      },
+      "0.6": {
+        "raw_rejections": 1709,
+        "bh_rejections": 0,
+        "bh_proportion": 0.0
+      }
+    },
+    "classical_mk": {
+      "raw_rejections": 3158,
+      "bh_rejections": 2500,
+      "bh_proportion": 0.24473813020068527
+    },
+    "hamed_rao": {
+      "raw_rejections": 3228,
+      "bh_rejections": 2437,
+      "bh_proportion": 0.238570729319628
+    },
+    "detrended_lag1": {
+      "p05": -0.20015295257185803,
+      "p25": 0.019130377840098516,
+      "p50": 0.14691751301474829,
+      "p75": 0.28422886376540635,
+      "p95": 0.5629298063495847
+    },
+    "detrended_lag1_by_aridity": [
+      {
+        "class": "hyper-arid",
+        "pixels": 349,
+        "p05": -0.1612972329897595,
+        "p25": 0.19838174224081165,
+        "p50": 0.3784445138482035,
+        "p75": 0.5970106920133901,
+        "p95": 0.8262074447095478
+      },
+      {
+        "class": "arid",
+        "pixels": 8386,
+        "p05": -0.17208372424484766,
+        "p25": 0.03118176083021958,
+        "p50": 0.15117569452588417,
+        "p75": 0.2829398353832515,
+        "p95": 0.5441932884939646
+      },
+      {
+        "class": "semi-arid",
+        "pixels": 1479,
+        "p05": -0.27597770205031563,
+        "p25": -0.08920716590261325,
+        "p50": 0.07825978482705455,
+        "p75": 0.22418826690407154,
+        "p95": 0.45169491492690134
+      }
+    ],
+    "wording": "The primary high-persistence test uses a fixed AR(1) coefficient of 0.6. Other coefficients are sensitivity scenarios. This was a design choice in the analysis, not a public preregistration.",
+    "detrended_lag1_note": "Pearson lag-1 correlation of Theil–Sen residuals after removing the residual mean. The uncentered ratio is not used."
+  },
+  "mod13": {
+    "windows": [
+      {
+        "start": 2001,
+        "end": 2024,
+        "dynamic_per_decade": 0.009501965039114579,
+        "complete_per_decade": 0.01009825533491173,
+        "complete_fraction_of_reference": 0.6896524736604551
+      },
+      {
+        "start": 2004,
+        "end": 2024,
+        "dynamic_per_decade": 0.009387739284589818,
+        "complete_per_decade": 0.011510170450030058,
+        "complete_fraction_of_reference": 0.6997050570146031
+      }
+    ],
+    "pixels_with_both_slopes": 16931,
+    "same_sign_fraction": 0.9334947729017778,
+    "note": "MOD13Q1 is another treatment of MODIS observations, not an independent sensor. Same-sign rate excludes exact zeroes."
+  },
+  "power": {
+    "seed": 20261210,
+    "definition": "Beta is residual standard deviations per year on a unit-variance AR(1), the same scale as the earlier calibration. This matrix uses 1,200 series and 12 replicates. It does not replace the calibration that used 8,000 series and 40 replicates.",
+    "fdp": "Mean across replicates of false discoveries divided by discoveries. A replicate with no discovery contributes 0.",
+    "scenarios": [
+      {
+        "true_rho": 0.0,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.018194444444444444,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.0,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.004652777777777777,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.0,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.00020833333333333335,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04055555555555555,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.015416666666666669,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.0022916666666666667,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.09423611111111112,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.043194444444444445,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.008680555555555558,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.19722222222222222,
+        "false_discovery_proportion": 0.8333333333333334,
+        "detection": null
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.10902777777777778,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.041666666666666664,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.3639583333333334,
+        "false_discovery_proportion": 1.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.27083333333333337,
+        "false_discovery_proportion": 0.8333333333333334,
+        "detection": null
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.1411111111111111,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04490740740740742,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04486111111111111,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0001388888888888889
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.044444444444444446,
+        "false_discovery_proportion": 0.020884934866306836,
+        "detection": 0.23694444444444443
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04041666666666666,
+        "false_discovery_proportion": 0.014228906362330167,
+        "detection": 0.45763888888888893
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04787037037037037,
+        "false_discovery_proportion": 0.030518948815414126,
+        "detection": 0.993611111111111
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.044583333333333336,
+        "false_discovery_proportion": 0.02325660590532817,
+        "detection": 0.9966666666666665
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.045000000000000005,
+        "false_discovery_proportion": 0.02798597514259431,
+        "detection": 1.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04388888888888889,
+        "false_discovery_proportion": 0.021060454187222147,
+        "detection": 1.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.014814814814814817,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.013194444444444446,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.014166666666666668,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.014305555555555556,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.014629629629629626,
+        "false_discovery_proportion": 0.0017763535138228754,
+        "detection": 0.9302777777777779
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.015,
+        "false_discovery_proportion": 0.005766560960765108,
+        "detection": 0.9794444444444445
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.015462962962962965,
+        "false_discovery_proportion": 0.0055151331506827815,
+        "detection": 1.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.01375,
+        "false_discovery_proportion": 0.005379690775583945,
+        "detection": 0.9998611111111111
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.002685185185185185,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.002638888888888889,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.001388888888888889,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.0019444444444444446,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.0014814814814814814,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.0025,
+        "false_discovery_proportion": 0.00023408239700374532,
+        "detection": 0.6569444444444444
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.0019444444444444446,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.971111111111111
+      },
+      {
+        "true_rho": 0.2,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.0022222222222222222,
+        "false_discovery_proportion": 0.0002777777777777778,
+        "detection": 0.997361111111111
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.10240740740740743,
+        "false_discovery_proportion": 0.027777777777777776,
+        "detection": 0.001388888888888889
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.09750000000000002,
+        "false_discovery_proportion": 0.023809523809523808,
+        "detection": 0.0043055555555555555
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.09796296296296296,
+        "false_discovery_proportion": 0.09575710488797388,
+        "detection": 0.3688888888888888
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.09333333333333334,
+        "false_discovery_proportion": 0.059078175734151556,
+        "detection": 0.5241666666666667
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.0925925925925926,
+        "false_discovery_proportion": 0.09040786787278755,
+        "detection": 0.9791666666666666
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.10166666666666667,
+        "false_discovery_proportion": 0.05782830343493123,
+        "detection": 0.9897222222222223
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.0924074074074074,
+        "false_discovery_proportion": 0.08334277646977817,
+        "detection": 1.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.10041666666666667,
+        "false_discovery_proportion": 0.05642863638799101,
+        "detection": 1.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04416666666666666,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.042777777777777776,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.044259259259259255,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.004722222222222222
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04370370370370371,
+        "false_discovery_proportion": 0.020132230437981728,
+        "detection": 0.9013888888888889
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04722222222222222,
+        "false_discovery_proportion": 0.018041194896501283,
+        "detection": 0.9647222222222221
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04351851851851852,
+        "false_discovery_proportion": 0.022260528545783944,
+        "detection": 0.9983333333333332
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04402777777777778,
+        "false_discovery_proportion": 0.01863847622271601,
+        "detection": 0.9997222222222222
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.01037037037037037,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.009166666666666665,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.009444444444444443,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.009583333333333334,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.011574074074074075,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.011250000000000001,
+        "false_discovery_proportion": 0.0020012247880318826,
+        "detection": 0.6833333333333332
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.00972222222222222,
+        "false_discovery_proportion": 0.0005737251649089544,
+        "detection": 0.9583333333333334
+      },
+      {
+        "true_rho": 0.4,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.010555555555555556,
+        "false_discovery_proportion": 0.0022252434846406423,
+        "detection": 0.995
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.19675925925925927,
+        "false_discovery_proportion": 0.4467719925259241,
+        "detection": 0.09055555555555556
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.19499999999999998,
+        "false_discovery_proportion": 0.25869467663800777,
+        "detection": 0.14583333333333331
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.1938888888888889,
+        "false_discovery_proportion": 0.2960916585732753,
+        "detection": 0.49999999999999994
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.19555555555555557,
+        "false_discovery_proportion": 0.1541302551932706,
+        "detection": 0.5826388888888889
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.19620370370370369,
+        "false_discovery_proportion": 0.252333550774664,
+        "detection": 0.967777777777778
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.19611111111111112,
+        "false_discovery_proportion": 0.12752452586074295,
+        "detection": 0.9805555555555556
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.19805555555555554,
+        "false_discovery_proportion": 0.24570453644460385,
+        "detection": 1.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.2009722222222222,
+        "false_discovery_proportion": 0.12537827408226315,
+        "detection": 0.9998611111111111
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.11074074074074074,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.10972222222222222,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0001388888888888889
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.1111111111111111,
+        "false_discovery_proportion": 0.023166023166023165,
+        "detection": 0.01388888888888889
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.11458333333333331,
+        "false_discovery_proportion": 0.07165476853616563,
+        "detection": 0.26277777777777783
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.1101851851851852,
+        "false_discovery_proportion": 0.09650479314456147,
+        "detection": 0.8866666666666666
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.11125000000000002,
+        "false_discovery_proportion": 0.060654733429060526,
+        "detection": 0.9436111111111111
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.10999999999999999,
+        "false_discovery_proportion": 0.09701365876526928,
+        "detection": 0.9966666666666666
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.11625,
+        "false_discovery_proportion": 0.06611685155556521,
+        "detection": 0.9990277777777777
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04092592592592593,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04194444444444445,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04064814814814815,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.041666666666666664,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04018518518518519,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.037083333333333336,
+        "false_discovery_proportion": 0.009975668326923556,
+        "detection": 0.7318055555555555
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.038425925925925926,
+        "false_discovery_proportion": 0.010440568579764734,
+        "detection": 0.9458333333333334
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04305555555555555,
+        "false_discovery_proportion": 0.01505912636655215,
+        "detection": 0.9893055555555555
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.36675925925925923,
+        "false_discovery_proportion": 0.6702513166110015,
+        "detection": 0.35833333333333334
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.3672222222222223,
+        "false_discovery_proportion": 0.4039530864720524,
+        "detection": 0.36861111111111106
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.36777777777777776,
+        "false_discovery_proportion": 0.5536844842419685,
+        "detection": 0.6444444444444445
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.36944444444444446,
+        "false_discovery_proportion": 0.3028441525134668,
+        "detection": 0.6659722222222223
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.3585185185185185,
+        "false_discovery_proportion": 0.46146563337964713,
+        "detection": 0.9677777777777777
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.36083333333333334,
+        "false_discovery_proportion": 0.2442107753324235,
+        "detection": 0.9726388888888889
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.37018518518518523,
+        "false_discovery_proportion": 0.46397295829859025,
+        "detection": 0.9997222222222222
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.2,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.365,
+        "false_discovery_proportion": 0.24093460075882953,
+        "detection": 0.9994444444444444
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.2632407407407407,
+        "false_discovery_proportion": 0.5470164546310597,
+        "detection": 0.14222222222222222
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.2633333333333333,
+        "false_discovery_proportion": 0.33768824863466307,
+        "detection": 0.15305555555555558
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.2657407407407408,
+        "false_discovery_proportion": 0.42519778161367894,
+        "detection": 0.44416666666666665
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.2670833333333334,
+        "false_discovery_proportion": 0.23025883762949664,
+        "detection": 0.5104166666666666
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.2665740740740741,
+        "false_discovery_proportion": 0.33431676626272666,
+        "detection": 0.9261111111111111
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.26375,
+        "false_discovery_proportion": 0.1748954541576119,
+        "detection": 0.9420833333333332
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.26462962962962966,
+        "false_discovery_proportion": 0.3249817173090783,
+        "detection": 0.9952777777777778
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.4,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.27375,
+        "false_discovery_proportion": 0.17495020946314585,
+        "detection": 0.9972222222222221
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.1451851851851852,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.05,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.14527777777777776,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.1437037037037037,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.1420833333333333,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.1437037037037037,
+        "false_discovery_proportion": 0.08011202642805948,
+        "detection": 0.6711111111111111
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.14638888888888887,
+        "false_discovery_proportion": 0.07389306806281841,
+        "detection": 0.8322222222222222
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.14981481481481482,
+        "false_discovery_proportion": 0.10647588161494421,
+        "detection": 0.9702777777777776
+      },
+      {
+        "true_rho": 0.8,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.3,
+        "pi": 0.5,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.14180555555555555,
+        "false_discovery_proportion": 0.07339803499143632,
+        "detection": 0.9886111111111111
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.1,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.04027777777777778,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.75,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.03861111111111111,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.1,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.038503086419753085,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.75,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.03722222222222222,
+        "false_discovery_proportion": 0.007563670497896312,
+        "detection": 0.8500925925925925
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 1,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.03965277777777778,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.1,
+        "pi": 0.25,
+        "realistic_missingness": 1,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.040185185185185185,
+        "false_discovery_proportion": 0.0,
+        "detection": 0.0
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.5,
+        "realistic_missingness": 1,
+        "spatial_share_0.5": 0,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.042916666666666665,
+        "false_discovery_proportion": 0.00988436915409283,
+        "detection": 0.6334722222222223
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.0,
+        "pi": 0.0,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 1,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.043541666666666666,
+        "false_discovery_proportion": 0.0,
+        "detection": null
+      },
+      {
+        "true_rho": 0.6,
+        "test_rho": 0.6,
+        "beta_sd_per_year": 0.2,
+        "pi": 0.25,
+        "realistic_missingness": 0,
+        "spatial_share_0.5": 1,
+        "replicates": 12,
+        "series": 1200,
+        "raw_false_positive": 0.03898148148148148,
+        "false_discovery_proportion": 0.0004901960784313725,
+        "detection": 0.12861111111111112
+      }
+    ]
+  },
+  "archive_note": "The earlier flux section used a cell set outside the vegetation candidates and is omitted. Flux results are in r11.json."
+}

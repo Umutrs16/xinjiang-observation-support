@@ -1,0 +1,770 @@
+{
+  "reference_area_km2": 491382.31138801575,
+  "published_dynamic_interval_check": {
+    "estimate": 0.017440346076592565,
+    "interval95": [
+      0.015238187561235031,
+      0.019882494705768902
+    ]
+  },
+  "windows": [
+    {
+      "start": 2001,
+      "end": 2024,
+      "dynamic_per_decade": 0.017440346076592565,
+      "fixed_per_decade": 0.008606853910292676,
+      "difference_dynamic_minus_fixed": 0.008833492166299889,
+      "fixed_area_km2": 224605.45518684387,
+      "fixed_fraction_of_reference": 0.4570890119190435,
+      "first_year_valid_fraction": 0.46941820180027366,
+      "last_year_valid_fraction": 0.8902997833534482
+    },
+    {
+      "start": 2002,
+      "end": 2024,
+      "dynamic_per_decade": 0.015153301910977302,
+      "fixed_per_decade": 0.011641477254927424,
+      "difference_dynamic_minus_fixed": 0.003511824656049878,
+      "fixed_area_km2": 322895.8099708557,
+      "fixed_fraction_of_reference": 0.6571172842155563,
+      "first_year_valid_fraction": 0.6814189806628163,
+      "last_year_valid_fraction": 0.8902997833534482
+    },
+    {
+      "start": 2003,
+      "end": 2024,
+      "dynamic_per_decade": 0.015153301910977302,
+      "fixed_per_decade": 0.013741767781340786,
+      "difference_dynamic_minus_fixed": 0.0014115341296365158,
+      "fixed_area_km2": 377617.9071369171,
+      "fixed_fraction_of_reference": 0.768480871992021,
+      "first_year_valid_fraction": 0.8785773613235075,
+      "last_year_valid_fraction": 0.8902997833534482
+    },
+    {
+      "start": 2004,
+      "end": 2024,
+      "dynamic_per_decade": 0.014782829372438116,
+      "fixed_per_decade": 0.015338225795331244,
+      "difference_dynamic_minus_fixed": -0.0005553964228931282,
+      "fixed_area_km2": 380822.7835884094,
+      "fixed_fraction_of_reference": 0.7750030368669417,
+      "first_year_valid_fraction": 0.9787664949171958,
+      "last_year_valid_fraction": 0.8902997833534482
+    },
+    {
+      "start": 2005,
+      "end": 2024,
+      "dynamic_per_decade": 0.014782829372438116,
+      "fixed_per_decade": 0.015243433336254164,
+      "difference_dynamic_minus_fixed": -0.0004606039638160482,
+      "fixed_area_km2": 381220.0725326538,
+      "fixed_fraction_of_reference": 0.7758115497804859,
+      "first_year_valid_fraction": 0.913737810236385,
+      "last_year_valid_fraction": 0.8902997833534482
+    },
+    {
+      "start": 2001,
+      "end": 2023,
+      "dynamic_per_decade": 0.015824936438917452,
+      "fixed_per_decade": 0.007517578361713115,
+      "difference_dynamic_minus_fixed": 0.008307358077204337,
+      "fixed_area_km2": 224627.6181602478,
+      "fixed_fraction_of_reference": 0.45713411523857755,
+      "first_year_valid_fraction": 0.46941820180027366,
+      "last_year_valid_fraction": 0.8861177724021391
+    },
+    {
+      "start": 2003,
+      "end": 2023,
+      "dynamic_per_decade": 0.014062031195539705,
+      "fixed_per_decade": 0.01219790868822526,
+      "difference_dynamic_minus_fixed": 0.001864122507314445,
+      "fixed_area_km2": 379036.64793777466,
+      "fixed_fraction_of_reference": 0.7713681163391974,
+      "first_year_valid_fraction": 0.8785773613235075,
+      "last_year_valid_fraction": 0.8861177724021391
+    }
+  ],
+  "completeness_thresholds": [
+    {
+      "minimum_fraction_of_years": 1.0,
+      "minimum_years": 24,
+      "area_km2": 224605.45518684387,
+      "fraction_of_reference": 0.4570890119190435,
+      "slope_per_decade": 0.008606853910292676
+    },
+    {
+      "minimum_fraction_of_years": 0.9,
+      "minimum_years": 22,
+      "area_km2": 384596.7852268219,
+      "fraction_of_reference": 0.7826834143468555,
+      "slope_per_decade": 0.014607363053611766
+    },
+    {
+      "minimum_fraction_of_years": 0.8,
+      "minimum_years": 20,
+      "area_km2": 411424.51243782043,
+      "fraction_of_reference": 0.8372798590890722,
+      "slope_per_decade": 0.015794604716664815
+    },
+    {
+      "minimum_fraction_of_years": 0.7,
+      "minimum_years": 17,
+      "area_km2": 431420.8558540344,
+      "fraction_of_reference": 0.8779739234719149,
+      "slope_per_decade": 0.016698486487982125
+    }
+  ],
+  "paired_2001_2024_seed_20261112": {
+    "seed": 20261112,
+    "draws": 1000,
+    "block_degrees": 0.5,
+    "blocks": 505,
+    "finite_draws": 1000,
+    "dynamic": {
+      "estimate": 0.017440346076592565,
+      "interval95": [
+        0.015238187561235031,
+        0.019882494705768902
+      ]
+    },
+    "fixed": {
+      "estimate": 0.008606853910292676,
+      "interval95": [
+        0.006181735362296229,
+        0.011234536999080797
+      ]
+    },
+    "dynamic_minus_fixed": {
+      "estimate": 0.008833492166299889,
+      "interval95": [
+        0.007014811016671673,
+        0.010848676184313899
+      ]
+    },
+    "dynamic_over_fixed": {
+      "estimate": 2.0263322996264854,
+      "interval95": [
+        1.6487799853560847,
+        2.6223997447646314
+      ]
+    }
+  },
+  "paired_2004_2024_seed_20261207": {
+    "seed": 20261207,
+    "draws": 1000,
+    "block_degrees": 0.5,
+    "blocks": 505,
+    "finite_draws": 1000,
+    "dynamic": {
+      "estimate": 0.014782829372438116,
+      "interval95": [
+        0.01249170963849789,
+        0.017766639633624053
+      ]
+    },
+    "fixed": {
+      "estimate": 0.015338225795331244,
+      "interval95": [
+        0.0126357889472173,
+        0.017547564989171902
+      ]
+    },
+    "dynamic_minus_fixed": {
+      "estimate": -0.0005553964228931282,
+      "interval95": [
+        -0.0011854796055369842,
+        0.001387971034785391
+      ]
+    },
+    "dynamic_over_fixed": {
+      "estimate": 0.9637900477992583,
+      "interval95": [
+        0.9232452438738518,
+        1.0996457044565975
+      ]
+    }
+  },
+  "decomposition_2001_2005_versus_2020_2024": {
+    "aridity": {
+      "early_years": [
+        2001,
+        2005
+      ],
+      "late_years": [
+        2020,
+        2024
+      ],
+      "pooled_mean_early": 0.2272924364749093,
+      "pooled_mean_late": 0.25291816486282903,
+      "delta": 0.02562572838791974,
+      "within": 0.020756675468308276,
+      "composition": 0.00486905291961148,
+      "identity_residual": -1.8214596497756474e-17,
+      "classes": [
+        {
+          "class": "hyper-arid",
+          "share_early": 0.11861428957294445,
+          "share_late": 0.1313369276691354,
+          "mean_early": 0.1973243333651698,
+          "mean_late": 0.24291978872936384,
+          "within": 0.00569831978449361,
+          "composition": 0.0028005333196920276
+        },
+        {
+          "class": "arid",
+          "share_early": 0.6452995437189178,
+          "share_late": 0.6030012288285034,
+          "mean_early": 0.18828230775193905,
+          "mean_late": 0.21002478019036638,
+          "within": 0.013570572570989927,
+          "composition": -0.008423859314433822
+        },
+        {
+          "class": "semi-arid",
+          "share_early": 0.2269749714998799,
+          "share_late": 0.25469179833177336,
+          "mean_early": 0.3472808625957459,
+          "mean_late": 0.35233475710228085,
+          "within": 0.0012171465210163081,
+          "composition": 0.009695562490029013
+        },
+        {
+          "class": "dry sub-humid",
+          "share_early": 0.0077857310610333075,
+          "share_late": 0.009856944473024048,
+          "mean_early": 0.403527443278366,
+          "mean_late": 0.4325263168713046,
+          "within": 0.00025580885882668013,
+          "composition": 0.0008658228805836438
+        },
+        {
+          "class": "humid",
+          "share_early": 0.0013254641472244836,
+          "share_late": 0.0011131006975638005,
+          "mean_early": 0.31886455497405597,
+          "mean_late": 0.33102558732342197,
+          "within": 1.4827732981748497e-05,
+          "composition": -6.900645625938234e-05
+        }
+      ]
+    },
+    "elevation": {
+      "early_years": [
+        2001,
+        2005
+      ],
+      "late_years": [
+        2020,
+        2024
+      ],
+      "pooled_mean_early": 0.2272924364749093,
+      "pooled_mean_late": 0.252918164862829,
+      "delta": 0.025625728387919683,
+      "within": 0.0237524009108715,
+      "composition": 0.0018733274770481982,
+      "identity_residual": -1.496198998029996e-17,
+      "classes": [
+        {
+          "class": "<1000 m",
+          "share_early": 0.4720205179775967,
+          "share_late": 0.43109715698330336,
+          "mean_early": 0.19900060420473775,
+          "mean_late": 0.22538038548315337,
+          "within": 0.011912023367069894,
+          "composition": -0.008683548220056523
+        },
+        {
+          "class": "1000–2000 m",
+          "share_early": 0.3612855740439427,
+          "share_late": 0.37520348649139273,
+          "mean_early": 0.26397951383741713,
+          "mean_late": 0.28364965692151967,
+          "within": 0.0072434226003031486,
+          "composition": 0.003810927426146279
+        },
+        {
+          "class": "2000–3500 m",
+          "share_early": 0.15568191954600952,
+          "share_late": 0.18304978274370934,
+          "mean_early": 0.23518563110021964,
+          "mean_late": 0.26131225607927316,
+          "within": 0.004424958077119944,
+          "composition": 0.00679404312713768
+        },
+        {
+          "class": ">=3500 m",
+          "share_early": 0.011011988432451074,
+          "share_late": 0.010649573781594554,
+          "mean_early": 0.12476652303515365,
+          "mean_late": 0.14064689811419467,
+          "within": 0.00017199686637851347,
+          "composition": -4.809485617923776e-05
+        }
+      ]
+    },
+    "irrigation": {
+      "early_years": [
+        2001,
+        2005
+      ],
+      "late_years": [
+        2020,
+        2024
+      ],
+      "pooled_mean_early": 0.22729243647490932,
+      "pooled_mean_late": 0.252918164862829,
+      "delta": 0.025625728387919655,
+      "within": 0.02631059701659292,
+      "composition": -0.0006848686286732574,
+      "identity_residual": -7.047314121155779e-18,
+      "classes": [
+        {
+          "class": "0",
+          "share_early": 0.5556972303650094,
+          "share_late": 0.5633460346922154,
+          "mean_early": 0.20109849221985537,
+          "mean_late": 0.2123244973941865,
+          "within": 0.006281192741916396,
+          "composition": 0.0015810957759631726
+        },
+        {
+          "class": "0–10",
+          "share_early": 0.16023956829253935,
+          "share_late": 0.1578543782333498,
+          "mean_early": 0.21460996140996136,
+          "mean_late": 0.22084789897931173,
+          "within": 0.0009921250898083862,
+          "composition": -0.0005193248798982228
+        },
+        {
+          "class": "10–50",
+          "share_early": 0.15091690460891527,
+          "share_late": 0.1486236708382332,
+          "mean_early": 0.22937919584335542,
+          "mean_late": 0.2889077816792249,
+          "within": 0.008915613428415653,
+          "composition": -0.0005942765998797624
+        },
+        {
+          "class": ">50",
+          "share_early": 0.13314629673353595,
+          "share_late": 0.1301759162362015,
+          "mean_early": 0.34951295434762886,
+          "mean_late": 0.42638961159808064,
+          "within": 0.010121665756452488,
+          "composition": -0.0011523629248584447
+        }
+      ]
+    },
+    "land_cover_cohort": {
+      "early_years": [
+        2001,
+        2005
+      ],
+      "late_years": [
+        2020,
+        2024
+      ],
+      "pooled_mean_early": 0.22729243647490932,
+      "pooled_mean_late": 0.252918164862829,
+      "delta": 0.025625728387919655,
+      "within": 0.024425301541800955,
+      "composition": 0.001200426846118729,
+      "identity_residual": -2.862293735361732e-17,
+      "classes": [
+        {
+          "class": "stable natural vegetation",
+          "share_early": 0.4512916816932513,
+          "share_late": 0.460764885277569,
+          "mean_early": 0.2451331793707405,
+          "mean_late": 0.2601392925513234,
+          "within": 0.006843212035529007,
+          "composition": 0.002393274496034578
+        },
+        {
+          "class": "stable cropland",
+          "share_early": 0.057227081772951195,
+          "share_late": 0.05698424055524331,
+          "mean_early": 0.44785939819381776,
+          "mean_late": 0.48929522024914146,
+          "within": 0.002366220014347143,
+          "composition": -0.00011378988436162923
+        },
+        {
+          "class": "natural vegetation to cropland",
+          "share_early": 0.029318347380217775,
+          "share_late": 0.028675732758477703,
+          "mean_early": 0.29733943902635335,
+          "mean_late": 0.43882444047962965,
+          "within": 0.004102646256352376,
+          "composition": -0.00023653483648372075
+        },
+        {
+          "class": "barren to cropland",
+          "share_early": 0.0015230697307947458,
+          "share_late": 0.0016420647487928907,
+          "mean_early": 0.13889707141841903,
+          "mean_late": 0.433297305986692,
+          "within": 0.0004659081666153645,
+          "composition": 3.4044140118879235e-05
+        },
+        {
+          "class": "stable barren",
+          "share_early": 0.20314460882531668,
+          "share_late": 0.19324011378684383,
+          "mean_early": 0.11731624586261889,
+          "mean_late": 0.11923485184431404,
+          "within": 0.0003802530499281311,
+          "composition": -0.0011714595867918117
+        },
+        {
+          "class": "other or mixed",
+          "share_early": 0.25749521059746827,
+          "share_late": 0.2586929628730733,
+          "mean_early": 0.22631477850183182,
+          "mean_late": 0.2660950855553597,
+          "within": 0.010267062019028932,
+          "composition": 0.0002948925176024336
+        }
+      ]
+    },
+    "completeness": {
+      "early_years": [
+        2001,
+        2005
+      ],
+      "late_years": [
+        2020,
+        2024
+      ],
+      "pooled_mean_early": 0.22729243647490932,
+      "pooled_mean_late": 0.25291816486282903,
+      "delta": 0.02562572838791971,
+      "within": 0.0193678621355235,
+      "composition": 0.006257866252396202,
+      "identity_residual": 6.938893903907228e-18,
+      "classes": [
+        {
+          "class": "<80% of years",
+          "share_early": 0.07152614968556789,
+          "share_late": 0.08240515304653012,
+          "mean_early": 0.2703473698521591,
+          "mean_late": 0.32004440009770374,
+          "within": 0.00382496430380658,
+          "composition": 0.0032114370247844993
+        },
+        {
+          "class": "80–99% of years",
+          "share_early": 0.3457374022584469,
+          "share_late": 0.4135477668952675,
+          "mean_early": 0.2679435414731242,
+          "mean_late": 0.29358591933637807,
+          "within": 0.009734938606702081,
+          "composition": 0.01903875874590481
+        },
+        {
+          "class": "all 24 years",
+          "share_early": 0.5827364480559852,
+          "share_late": 0.5040470800582024,
+          "mean_early": 0.19788950294016777,
+          "mean_late": 0.20857784900866763,
+          "within": 0.0058079592250148415,
+          "composition": -0.015992329518293106
+        }
+      ]
+    },
+    "region": {
+      "early_years": [
+        2001,
+        2005
+      ],
+      "late_years": [
+        2020,
+        2024
+      ],
+      "pooled_mean_early": 0.22729243647490932,
+      "pooled_mean_late": 0.2529181648628291,
+      "delta": 0.025625728387919766,
+      "within": 0.026319638405229384,
+      "composition": -0.0006939100173096437,
+      "identity_residual": 2.5695591487906455e-17,
+      "classes": [
+        {
+          "class": "south",
+          "share_early": 0.283997164742143,
+          "share_late": 0.3105973416073177,
+          "mean_early": 0.20468447001888504,
+          "mean_late": 0.24557978369706815,
+          "within": 0.012158064424242816,
+          "composition": 0.005988554392455134
+        },
+        {
+          "class": "north",
+          "share_early": 0.6518881360411871,
+          "share_late": 0.6261238730681711,
+          "mean_early": 0.24331610285262475,
+          "mean_late": 0.2643953510391519,
+          "within": 0.013469766162689177,
+          "composition": -0.0065404057062400205
+        },
+        {
+          "class": "east",
+          "share_early": 0.06411469921666987,
+          "share_late": 0.06327878532451121,
+          "mean_early": 0.16451370269630874,
+          "mean_late": 0.17537466345562855,
+          "within": 0.000691807818297391,
+          "composition": -0.00014205870352475684
+        }
+      ]
+    }
+  },
+  "fixed_stratum_weights": {
+    "aridity": {
+      "slope_per_decade": 0.01537812608999976,
+      "minimum_reference_weight_covered": 0.996856877986875,
+      "note": "Stratum weights are the reference-area shares. A year with an empty stratum is renormalized over the strata that have a valid pixel, and that covered weight is reported."
+    },
+    "elevation": {
+      "slope_per_decade": 0.01701264108639827,
+      "minimum_reference_weight_covered": 1.0,
+      "note": "Stratum weights are the reference-area shares. A year with an empty stratum is renormalized over the strata that have a valid pixel, and that covered weight is reported."
+    },
+    "irrigation": {
+      "slope_per_decade": 0.017219710799112213,
+      "minimum_reference_weight_covered": 1.0,
+      "note": "Stratum weights are the reference-area shares. A year with an empty stratum is renormalized over the strata that have a valid pixel, and that covered weight is reported."
+    },
+    "land_cover_cohort": {
+      "slope_per_decade": 0.017092999593055103,
+      "minimum_reference_weight_covered": 0.9999999999999999,
+      "note": "Stratum weights are the reference-area shares. A year with an empty stratum is renormalized over the strata that have a valid pixel, and that covered weight is reported."
+    },
+    "completeness": {
+      "slope_per_decade": 0.019241508023108495,
+      "minimum_reference_weight_covered": 1.0,
+      "note": "Stratum weights are the reference-area shares. A year with an empty stratum is renormalized over the strata that have a valid pixel, and that covered weight is reported."
+    },
+    "region": {
+      "slope_per_decade": 0.0178739649602927,
+      "minimum_reference_weight_covered": 1.0,
+      "note": "Stratum weights are the reference-area shares. A year with an empty stratum is renormalized over the strata that have a valid pixel, and that covered weight is reported."
+    }
+  },
+  "artificial_masks": {
+    "mask_2001_on_2004_2024": {
+      "mask_year": 2001,
+      "analysis_window": [
+        2004,
+        2024
+      ],
+      "mask_area_km2": 230663.8010082245,
+      "mask_fraction_of_reference": 0.46941820180027366,
+      "unmasked_slope_per_decade": 0.014782829372438116,
+      "masked_slope_per_decade": 0.009913708227565661,
+      "masked_minus_unmasked": -0.004869121144872455,
+      "annual_mean_difference_median": -0.03916447365954537,
+      "annual_mean_difference_max_abs": 0.04994663111220246
+    },
+    "mask_2002_on_2004_2024": {
+      "mask_year": 2002,
+      "analysis_window": [
+        2004,
+        2024
+      ],
+      "mask_area_km2": 334837.23374176025,
+      "mask_fraction_of_reference": 0.6814189806628163,
+      "unmasked_slope_per_decade": 0.014782829372438116,
+      "masked_slope_per_decade": 0.014429880873114441,
+      "masked_minus_unmasked": -0.0003529484993236749,
+      "annual_mean_difference_median": -0.018780983700989323,
+      "annual_mean_difference_max_abs": 0.023649556701259927
+    }
+  },
+  "ipw": {
+    "covariates": [
+      "year",
+      "terra_only_calendar_year",
+      "elevation_km",
+      "aridity",
+      "irrigation_percent",
+      "latitude",
+      "north",
+      "east"
+    ],
+    "omitted": "Slope, aspect, and snow cover were not on the stored grid, so they are not in the model.",
+    "pixel_years": 525840,
+    "coefficients": {
+      "year": 0.0004702373636232292,
+      "terra_only_calendar_year": -2.8706043733937445,
+      "elevation_km": -0.9288144011320616,
+      "aridity": -5.114105371505778,
+      "irrigation_percent": -0.007209376813885074,
+      "latitude": 0.0948500776255635,
+      "north": 0.5853788593454893,
+      "east": 0.5847105557682876
+    },
+    "intercept": 0.042198911309670246,
+    "uncapped": {
+      "slope_per_decade": 0.01593677569797331,
+      "effective_sample_size_min": 7620.20592146379,
+      "effective_sample_size_median": 19133.216547850363,
+      "max_inverse_probability": 51.63805815084937
+    },
+    "weight_capped_at_20": {
+      "slope_per_decade": 0.01593677569797331,
+      "effective_sample_size_min": 7689.314610692984,
+      "effective_sample_size_median": 19133.216547850363,
+      "max_inverse_probability": null
+    },
+    "warning": "IPW removes bias only if the missingness is explained by these covariates. A capped-weight result is a sensitivity, not a proof of unbiasedness."
+  },
+  "chain_support": {
+    "rule": "A MOD13 year is valid when strict composites reach 70% of 13, or 14 in a leap year. MCD43 uses 70% of 26 anchors.",
+    "slopes_per_decade": {
+      "mcd43_own_support_2001_2024": 0.017440346076592565,
+      "mcd43_on_common_support_2001_2024": 0.012927249665926899,
+      "mcd43_own_support_2004_2024": 0.014782829372438116,
+      "mcd43_on_common_support_2004_2024": 0.01161899863738265
+    },
+    "common_valid_fraction_by_year": [
+      0.46789098720938427,
+      0.6702885675381558,
+      0.8312492982568257,
+      0.9087111863178056,
+      0.8626519409800995,
+      0.8806442479791076,
+      0.9041413997171123,
+      0.8877659016647818,
+      0.8921049689600649,
+      0.81664909934583,
+      0.8908773825983218,
+      0.8279846317710153,
+      0.889456686181278,
+      0.8712506322265379,
+      0.8348579496348745,
+      0.8258712274502282,
+      0.8278595266773652,
+      0.8501379629103613,
+      0.8063643289492373,
+      0.818776599930677,
+      0.8279765122635749,
+      0.8426305396744636,
+      0.8345745351591686,
+      0.8096030591673212
+    ]
+  },
+  "detectability": {
+    "family_pixels": 18448,
+    "minimum_valid_years": 20,
+    "rho": {
+      "0.2": {
+        "raw_rejections": 5957,
+        "bh_rejections": 4625,
+        "min_p": 5.294459562427022e-08
+      },
+      "0.4": {
+        "raw_rejections": 4947,
+        "bh_rejections": 3369,
+        "min_p": 5.8127806427524875e-06
+      },
+      "0.6": {
+        "raw_rejections": 3828,
+        "bh_rejections": 0,
+        "min_p": 0.0002558652746265712,
+        "max_abs_gap_versus_stored_p": 2.979758650933917e-08,
+        "stored_finite": 18448
+      }
+    },
+    "complete_24_year_pixels": 10215,
+    "complete_case_tests": {
+      "classical_mk_raw_rejections": 3158,
+      "classical_mk_bh_rejections": 2500,
+      "hamed_rao_raw_rejections": 3228,
+      "hamed_rao_bh_rejections": 2437,
+      "note": "Hamed–Rao and classical MK are reported for pixels observed in all 24 years. They are sensitivities. The pre-specified pixel decision remains the Gaussian AR(1) test at correlation 0.6 with BH correction."
+    }
+  },
+  "region_error": null,
+  "dynamic_annual_mean": [
+    0.1896207560236422,
+    0.22844830334567678,
+    0.22933444644010664,
+    0.23258345195518926,
+    0.23815267489012307,
+    0.22451756913151302,
+    0.24078101607154917,
+    0.22721161037021337,
+    0.23258703746627885,
+    0.24443068258700718,
+    0.24735454940856944,
+    0.242082538713331,
+    0.256465664889861,
+    0.23566641959122758,
+    0.24210145891091503,
+    0.27332592735700034,
+    0.2683860414373409,
+    0.2571925646988843,
+    0.26114028044287246,
+    0.25509505968876806,
+    0.2515769611929798,
+    0.2469714131455547,
+    0.239871888553999,
+    0.2710279084004458
+  ],
+  "fixed_annual_mean": [
+    0.1894413383592484,
+    0.20965367907082258,
+    0.1988327631276269,
+    0.19357779410418324,
+    0.1979419400389578,
+    0.1930157638054446,
+    0.20183348805326543,
+    0.18353930018633727,
+    0.1945981884887158,
+    0.21002550051576477,
+    0.20968424955332285,
+    0.19824917960478022,
+    0.21916148533952012,
+    0.1965273502331702,
+    0.20666064423914393,
+    0.24276548036894613,
+    0.22873453684283201,
+    0.21624840601056528,
+    0.21778925226880388,
+    0.2050380075828699,
+    0.20764260895948744,
+    0.20343186737073216,
+    0.2041709050934756,
+    0.22260585603677288
+  ],
+  "valid_fraction_of_reference": [
+    0.46941820180027366,
+    0.6814189806628163,
+    0.8785773613235075,
+    0.9787664949171958,
+    0.913737810236385,
+    0.9275842887868347,
+    0.9412304094067987,
+    0.94187271563681,
+    0.9328416899165045,
+    0.8446374117467303,
+    0.9501660035775551,
+    0.8895154124738558,
+    0.9519930744686489,
+    0.9342913330949895,
+    0.9048253220894099,
+    0.8989413045644695,
+    0.9123166717945975,
+    0.9166709491396915,
+    0.9054963484304694,
+    0.9370905064117782,
+    0.9172915938050121,
+    0.9033900060951358,
+    0.8861177724021391,
+    0.8902997833534482
+  ],
+  "archive_note": "The earlier carbon and water-use section is omitted. Use r11.json for the flux and ecosystem GPP-to-ET results."
+}
